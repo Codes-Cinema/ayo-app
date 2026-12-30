@@ -1,6 +1,6 @@
 # Ayo
 
-The old seed game of Nigeria, on your phone. Tap one of your holes and the seeds share themselves out around the board. If your last seed makes 2 or 3 in a hole on the other side, you win those seeds. The first to 25 wins. Play twelve people under the tree, each harder than the one before, or play online with other people. It is free and has no ads. Only playing online needs internet.
+The old seed game of Nigeria, on your phone. Tap one of your holes and the seeds share themselves out around the board. If your last seed makes 2 or 3 in a hole on the other side, you win those seeds. The first to 25 wins. Play sixty people under the tree, each harder than the one before, or play online with other people. It is free and has no ads. Only playing online needs internet.
 
 **This is a test version.** When the final version comes out, you may have to remove this one first, and your stars in the game would start again.
 
