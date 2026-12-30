@@ -1,6 +1,6 @@
 # Ayo
 
-The old seed game of Nigeria, on your phone. Tap one of your holes and the seeds share themselves out around the board. If your last seed makes 2 or 3 in a hole on the other side, you win those seeds. The first to 25 wins. Play twelve people under the tree, each harder than the one before, or play with a friend on the same phone. It is free, has no ads, and plays without internet.
+The old seed game of Nigeria, on your phone. Tap one of your holes and the seeds share themselves out around the board. If your last seed makes 2 or 3 in a hole on the other side, you win those seeds. The first to 25 wins. Play twelve people under the tree, each harder than the one before, or play online with other people. It is free and has no ads. Only playing online needs internet.
 
 **This is a test version.** When the final version comes out, you may have to remove this one first, and your stars in the game would start again.
 
@@ -12,6 +12,10 @@ It works on Android 5.0 and newer.
 2. When the download finishes, open the file.
 3. Your phone may say it does not allow apps from this source. Tap **Settings**, allow it, then go back.
 4. Tap **Install**.
+
+## Playing online
+
+Tap **Two players**. You see who is there now; tap anyone and the game starts. To play with a friend, both of you open Two players at the same time. The game gives you a made-up name, and there is no chat.
 
 ## Updating
 
@@ -27,4 +31,9 @@ Not available yet.
 
 ## Privacy
 
-The game does not ask for your name, phone number or an account. Your stars stay on your phone. The only thing it does online is read the small file `latest.json` on this page to see if there is a new version.
+The game does not ask for your name, phone number or an account. Your stars stay on your phone.
+
+It goes online for two things:
+
+- **Checking for a new version.** It reads the small file `latest.json` on this page.
+- **Playing online, only when you use Two players.** Our server gives your phone a made-up name and face, which other players can see. It keeps those, a random code for your phone, the moves of your games and when your phone was last there. Games are deleted 30 days after the last move, or 2 days after somebody ends them.

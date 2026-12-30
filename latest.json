@@ -1,7 +1,7 @@
 {
   "android": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "url": "https://github.com/Codes-Cinema/ayo-app/releases/latest/download/Ayo.apk",
-    "notes": ["The first version."]
+    "notes": ["Two players now play online: tap anyone on the list."]
   }
 }
